@@ -7,17 +7,17 @@
 - **Learning platform:** courses, quizzes, live monitoring and separate learner, educator and admin panels (React, Express, MySQL)
 - **E-commerce:** storefront with admin panel, CRM, orders and analytics (Next.js, Drizzle, SQLite)
 - **WhatsApp automation:** shared inbox, auto-replies and broadcast campaigns on the official Cloud API (Node.js, React)
-- **Browser game:** Echo Loop, an original 40-level time-loop puzzle platformer (JavaScript, HTML5). [Play it](https://echo-loop-game.vercel.app)
 
-The code for these is private. The projects below are public.
+The code for these is private.
 
 ### Public projects
 
 | Project | What it is | Built with | Live |
 |---|---|---|---|
+| [Echo Loop](https://github.com/sahilcoder1727/echo-loop) | Original 40-level time-loop puzzle platformer (showcase, source is private) | JavaScript, HTML5 Canvas | [Play](https://echo-loop-game.vercel.app) |
 | [Dust Fragrance](https://github.com/sahilcoder1727/dust-fragrance) | Cinematic site on Marwari horses, with scroll-driven motion and sound | React, TypeScript, Motion | [Open](https://dust-fragrance.vercel.app) |
 | [A2Zee HR Solutions](https://github.com/sahilcoder1727/A2zee-HR-Solutions) | Multi-page company site with blog, gallery and career form | React, Tailwind CSS | [Open](https://a2zee-hr-solutions.vercel.app) |
-| [Vindra Dairy Farm](https://github.com/sahilcoder1727/vindra-dairy-farm) | Brand site for a buffalo dairy farm | React, TypeScript, Tailwind CSS | |
+| [Vindra Dairy Farm](https://github.com/sahilcoder1727/vindra-dairy-farm) | Brand site for a buffalo dairy farm | React, TypeScript, Tailwind CSS | [Open](https://vindra-dairy-farm.vercel.app) |
 
 ### Tools
 
