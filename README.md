@@ -7,7 +7,7 @@
 - **Learning platform:** courses, quizzes, live monitoring and separate learner, educator and admin panels (React, Express, MySQL)
 - **E-commerce:** storefront with admin panel, CRM, orders and analytics (Next.js, Drizzle, SQLite)
 - **WhatsApp automation:** shared inbox, auto-replies and broadcast campaigns on the official Cloud API (Node.js, React)
-- **Browser game:** an original 40-level time-loop puzzle platformer (JavaScript, HTML5)
+- **Browser game:** Echo Loop, an original 40-level time-loop puzzle platformer (JavaScript, HTML5). [Play it](https://echo-loop-game.vercel.app)
 
 The code for these is private. The projects below are public.
 
