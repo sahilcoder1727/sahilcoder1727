@@ -21,6 +21,6 @@ The code for these is private.
 
 ### Tools
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS, Three.js, Motion
-**Backend:** Node.js, Express, MySQL, MongoDB, SQLite
-**Deployment:** Vercel, Linux VPS, Nginx, PM2
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Three.js, Motion
+- **Backend:** Node.js, Express, MySQL, MongoDB, SQLite
+- **Deployment:** Vercel, Linux VPS, Nginx, PM2
